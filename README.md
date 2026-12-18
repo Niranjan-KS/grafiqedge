@@ -27,22 +27,22 @@ The platform showcases the academy's educational programs, creative capabilities
 Here are some previews of the live website.
 
 ### Homepage
-![GrafiqEdge Homepage](screenshots/homepage.png)
+![GrafiqEdge Homepage](homepage.png)
 
 ### Courses Section
-![GrafiqEdge Courses](screenshots/courses.png)
+![GrafiqEdge Courses](courses.png)
 
 ### Creative Services
-![GrafiqEdge Services](screenshots/services.png)
+![GrafiqEdge Services](services.png)
 
 ### Student Success Stories
-![GrafiqEdge Student Success](screenshots/student-success.png)
+![GrafiqEdge Student Success](student-success.png)
 
 ### Portfolio Section
-![GrafiqEdge Portfolio](screenshots/portfolio.png)
+![GrafiqEdge Portfolio](our-work.png)
 
 ### Contact / Enquiry Section
-![GrafiqEdge Contact](screenshots/contact.png)
+![GrafiqEdge Contact](contact-us.png)
 
 ## Project Information
 
